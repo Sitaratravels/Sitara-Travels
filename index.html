@@ -1,0 +1,2653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sitara Travels | Luxury Travel Services</title>
+
+<!-- SITARA TRAVELS FAVICON -->
+
+<link rel="icon"
+      type="image/png"
+      href="https://uploads.onecompiler.io/45cds2mdk/1797876638858/Sitara%20Travels%20Luxury%20Journey.png">
+
+<link rel="apple-touch-icon"
+      href="https://uploads.onecompiler.io/45cds2mdk/1797876638858/Sitara%20Travels%20Luxury%20Journey.png">
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+ font-family:Arial,sans-serif;
+ background:#f1e2dc;
+ color:#222;
+}
+
+header{
+ background:#171717;
+ color:white;
+ padding:15px 5%;
+ position:sticky;
+ top:0;
+ z-index:100;
+}
+
+.navbar{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:15px;
+}
+
+
+/* SITARA TRAVELS LOGO DESIGN */
+
+.sitara-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 15px;
+}
+
+.sitara-logo-img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.sitara-logo-name {
+  font-size: 25px;
+  font-weight: bold;
+  color: #38265c;
+  font-family: Arial, sans-serif;
+}
+
+/* MOBILE LOGO */
+
+@media (max-width: 600px) {
+  .sitara-logo-img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .sitara-logo-name {
+    font-size: 19px;
+  }
+}
+
+
+nav{
+ display:flex;
+ flex-wrap:wrap;
+ gap:17px;
+}
+
+nav a{
+ color:white;
+ text-decoration:none;
+ font-size:13px;
+ cursor:pointer;
+}
+
+nav a:hover{color:#e6bd70}
+
+.page{
+ display:none;
+ min-height:70vh;
+ padding:35px 6%;
+}
+
+.page.active{display:block}
+
+.hero{
+ min-height:430px;
+ background:
+ linear-gradient(#0005,#0008),
+ url("images/hero-road.jpg") center/cover;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ color:white;
+ padding:30px;
+}
+
+.hero h1{
+ font-family:Georgia,serif;
+ font-size:clamp(38px,6vw,65px);
+ font-style:italic;
+}
+
+.hero p{
+ margin:20px 0;
+ font-size:18px;
+}
+
+.btn{
+ display:inline-block;
+ padding:12px 22px;
+ background:#c99b4c;
+ color:#171717;
+ text-decoration:none;
+ border:0;
+ border-radius:4px;
+ font-weight:bold;
+ cursor:pointer;
+ margin:5px;
+}
+
+.section-title{
+ text-align:center;
+ color:#bd4939;
+ font-size:35px;
+ margin-bottom:30px;
+}
+
+.content{
+ max-width:1100px;
+ margin:auto;
+ line-height:1.8;
+}
+
+.about-layout{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:30px;
+ align-items:center;
+}
+
+.about-layout img{
+ width:100%;
+}
+
+h2.blue{color:#568cbd}
+
+.services-grid,
+.car-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:22px;
+}
+
+.card{
+ background:#fff8f4;
+ padding:18px;
+ border-radius:5px;
+ box-shadow:0 3px 12px #0001;
+}
+
+.card img{
+ width:100%;
+ aspect-ratio:4/3;
+ object-fit:cover;
+}
+
+.card h3{
+ color:#527b43;
+ margin:15px 0;
+ text-align:center;
+}
+
+.card p{
+ font-size:14px;
+ line-height:1.6;
+}
+
+.gallery-menu{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:12px;
+ margin-bottom:30px;
+}
+
+.gallery-menu button{
+ padding:12px 22px;
+ border:1px solid #b48c4a;
+ background:#fff8f4;
+ cursor:pointer;
+ border-radius:4px;
+}
+
+.gallery-menu button:hover{
+ background:#c99b4c;
+}
+
+.gallery-images{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:15px;
+ margin-top:25px;
+}
+
+.gallery-images img{
+ width:100%;
+ height:230px;
+ object-fit:cover;
+ border-radius:5px;
+}
+
+.booking-form{
+ max-width:750px;
+ margin:auto;
+ background:#fff8f4;
+ padding:25px;
+ border-radius:5px;
+}
+
+.form-grid{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:15px;
+}
+
+.form-group label{
+ display:block;
+ margin-bottom:7px;
+ font-weight:bold;
+ font-size:14px;
+}
+
+input,select,textarea{
+ width:100%;
+ padding:12px;
+ border:1px solid #c9b8ae;
+ border-radius:4px;
+ font-size:14px;
+}
+
+textarea{
+ min-height:90px;
+}
+
+.full{grid-column:1/-1}
+
+.contact-grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+ text-align:center;
+}
+
+.contact-card{
+ padding:25px 10px;
+ background:#fff8f4;
+ border:1px solid #d2b38b;
+}
+
+.contact-card a{
+ color:#527b43;
+ word-break:break-word;
+}
+
+footer{
+ background:#d04434;
+ color:white;
+ text-align:center;
+ padding:25px;
+ margin-top:30px;
+}
+
+@media(max-width:750px){
+ .about-layout,
+ .services-grid,
+ .car-grid,
+ .gallery-images,
+ .contact-grid{
+  grid-template-columns:1fr;
+ }
+ nav{gap:10px}
+ nav a{font-size:11px}
+ .form-grid{grid-template-columns:1fr}
+ .full{grid-column:auto}
+ .hero{min-height:320px}
+ .page{padding:25px 15px}
+}
+</style>
+</head>
+
+<body>
+
+
+<!-- SITARA TRAVELS WEBSITE LOGO -->
+
+<div class="sitara-logo">
+  <img
+    src="https://uploads.onecompiler.io/45cds2mdk/1797876624709/Sitara%20Travels%20Scenic%20Journey%20Badge.png"
+    alt="Sitara Travels Logo"
+    class="sitara-logo-img">
+
+  <span class="sitara-logo-name">Sitara Travels</span>
+</div>
+
+
+<header>
+ <div class="navbar">
+  <div class="logo">✦ SITARA TRAVELS</div>
+
+  <nav>
+   <a onclick="showPage('home')">Home</a>
+   <a onclick="showPage('about')">About</a>
+   <a onclick="showPage('services')">Services</a>
+   <a onclick="showPage('gallery')">Gallery ▾</a>
+   <a onclick="showPage('booking')">Booking</a>
+   <a onclick="showPage('contact')">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<!-- HOME PAGE -->
+
+<section id="home-banner" class="home"
+style="padding:0">
+
+ <div class="hero">
+  <div>
+   <h1>SITARA TRAVELS</h1>
+   <p>Luxury in Motion, Memories in Miles.</p>
+   <button class="btn"
+   onclick="showPage('booking')">
+   BOOK YOUR JOURNEY
+   </button>
+  </div>
+ </div>
+
+ <div class="content" style="padding:45px 10px;text-align:center">
+  <h2 class="section-title">WELCOME TO SITARA TRAVELS</h2>
+  <p>
+  Experience comfortable, reliable and memorable journeys
+  with Sitara Travels. Choose from our Ertiga, Swift Dzire
+  and Brezza travel services.
+  </p>
+  <br>
+  <button class="btn" onclick="showPage('services')">
+  EXPLORE OUR SERVICES
+  </button>
+ </div>
+
+</section>
+
+<style>
+.about {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 35px 20px;
+    background-color: #f0e1db;
+}
+
+.about img {
+    width: 100%;
+    max-width: 450px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h2 {
+    color: #38265c;
+    font-size: 28px;
+}
+
+.about-content h3 {
+    color: #557c43;
+}
+
+.about-content p {
+    color: #444;
+    line-height: 1.7;
+}
+
+.about-content strong {
+    color: #846d65;
+}
+
+@media (max-width: 600px) {
+    .about {
+        flex-direction: column;
+    }
+
+    .about img {
+        height: 230px;
+    }
+}
+/* SITARA TRAVELS HOMEPAGE BACKGROUND */
+
+#home-banner {
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2000&q=85");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    width: 100%;
+    min-height: 700px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+/* SITARA TRAVELS - HOMEPAGE TEXT COLORS */
+
+/* H1 and H2 - GOLD */
+#home-banner h1,
+#home-banner h2 {
+    color: #D4AF37 !important;
+    text-shadow: 2px 2px 8px #000000;
+    font-weight: bold;
+}
+
+/* Remaining Text - WHITE */
+#home-banner h3,
+#home-banner p,
+#home-banner span,
+#home-banner a,
+#home-banner button,
+#home-banner li {
+    color: #FFFFFF !important;
+    text-shadow: 2px 2px 8px #000000;
+}
+
+/* H1 Size */
+#home-banner h1 {
+    font-size: 48px;
+}
+
+/* H2 Size */
+#home-banner h2 {
+    font-size: 32px;
+}
+</style>
+
+<!-- ABOUT PAGE -->
+
+
+<section class="about" id="about">
+
+    <div>
+        <img src="https://uploads.onecompiler.io/45cds2mdk/1797877078770/WhatsApp%20Image%202026-12-19%20at%205.40.56%20PM.jpeg"
+        alt="Sitara Travels Travel Beyond Ordinary">
+    </div>
+
+    <div class="about-content">
+
+        <h2>About US</h2>
+
+        <h3>
+        ROYAL ERTIGA TRAVELS – TRAVEL WITH COMFORT
+        </h3>
+
+        <p>
+        Royal Ertiga Travels offers comfortable, reliable
+        and convenient travel services with Ertiga, Swift
+        and Brezza cars. Whether you are planning a family
+        vacation, a long-distance journey, a business trip,
+        airport pickup or a local city ride, we are here to
+        make every journey special. Our vehicles provide
+        a comfortable travel experience for different travel
+        needs. We focus on customer satisfaction, comfortable
+        rides and dependable service. Travel with us to
+        explore beautiful destinations and create
+        unforgettable memories. Choose Royal Ertiga Travels
+        for your next journey.
+        </p>
+
+        <strong>
+        Luxury in Motion, Memories in Miles.
+        </strong>
+
+    </div>
+
+</section>
+
+<!-- SERVICES PAGE -->
+
+<section class="services" id="services">
+
+    <h2>OUR SERVICES</h2>
+
+    <div class="car-container">
+
+
+<!-- SITARA TRAVELS CAR DIARIES -->
+
+
+<style>
+.car-diaries {
+    background-color: #f0e1db;
+    padding: 25px 15px;
+}
+
+.car-diaries h2 {
+    text-align: center;
+    color: #38265c;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+.diary-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 750px;
+    margin: 0 auto 22px;
+    padding: 12px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.10);
+}
+
+.diary-row img {
+    width: 180px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.diary-content {
+    text-align: left;
+    flex: 1;
+}
+
+.diary-content h3 {
+    color: #38265c;
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+
+.diary-content p {
+    color: #444;
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+@media (max-width: 600px) {
+    .diary-row {
+        gap: 12px;
+        padding: 10px;
+    }
+
+    .diary-row img {
+        width: 115px;
+        height: 100px;
+    }
+
+    .diary-content h3 {
+        font-size: 16px;
+    }
+
+    .diary-content p {
+        font-size: 12px;
+    }
+}
+</style>
+
+<!-- CAR DIARIES SECTION -->
+
+<section class="car-diaries">
+
+    <h2>Explore Our Car Diaries</h2>
+
+    <!-- ERTIGA -->
+    <div class="diary-row">
+
+        <img src="https://uploads.onecompiler.io/45cds2mdk/1797877782760/WhatsApp%20Image%202026-12-11%20at%2011.04.13%20AM%20(1).jpeg"
+             alt="Ertiga Car">
+
+        <div class="diary-content">
+
+            <h3>Ertiga Diaries</h3>
+
+            <p>
+            Experience spacious and comfortable journeys
+            with our Ertiga. Perfect for family trips,
+            group travel, weddings and special occasions.
+            Enjoy every journey with Sitara Travels.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- SWIFT -->
+    <div class="diary-row">
+
+        <img src="https://uploads.onecompiler.io/45cds2mdk/1797879235514/WhatsApp%20Image%202026-12-11%20at%207.27.59%20PM.jpeg"
+             alt="Swift Car">
+
+        <div class="diary-content">
+
+            <h3>Swift Diaries</h3>
+
+            <p>
+            Enjoy smooth and convenient rides with our
+            Swift. Ideal for city travel, short trips,
+            personal journeys and everyday transportation.
+            Travel comfortably with Sitara Travels.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- BREZZA -->
+    <div class="diary-row">
+
+        <img src="https://uploads.onecompiler.io/45cds2mdk/1797877885924/WhatsApp%20Image%202026-12-11%20at%2011.54.35%20AM%20(1).jpeg"
+             alt="Brezza Car">
+
+        <div class="diary-content">
+
+            <h3>Brezza Diaries</h3>
+
+            <p>
+            Discover stylish and enjoyable road trips
+            with our Brezza. Perfect for long drives,
+            weekend getaways and exploring beautiful
+            destinations with Sitara Travels.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY MAIN PAGE -->
+
+
+<style>
+.gallery-main {
+    background-color: #f0e1db;
+    padding: 35px 15px;
+    text-align: center;
+}
+
+.gallery-main h2 {
+    color: #38265c;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.gallery-main p {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.gallery-pictures {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.gallery-pictures img {
+    width: 350px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+}
+
+@media (max-width: 600px) {
+    .gallery-pictures {
+        gap: 18px;
+    }
+
+    .gallery-pictures img {
+        width: 95%;
+        max-width: 380px;
+        height: 220px;
+    }
+}
+</style>
+
+<!-- GALLERY MAIN PAGE -->
+
+<section id="gallery" class="gallery-main">
+
+    <h2>Our Travel Gallery</h2>
+
+    <p>
+        Explore beautiful journeys and memorable
+        moments with Sitara Travels.
+    </p>
+
+    <div class="gallery-pictures">
+
+        <img src="https://uploads.onecompiler.io/45cds2mdk/1797879621393/WhatsApp%20Image%202026-12-19%20at%205.40.57%20PM.jpeg"
+             alt="Sitara Travels Journey">
+
+        <img src="https://uploads.onecompiler.io/45cds2mdk/1797877078770/WhatsApp%20Image%202026-12-19%20at%205.40.56%20PM.jpeg"
+             alt="Sitara Travels Travel Experience">
+
+    </div>
+
+</section>
+
+
+<section class="destinations-page">
+
+<p class="intro">
+For your Sitara Travels website, I recommend adding these beautiful tourist destinations around Rajahmundry, Andhra Pradesh. You can make every destination name clickable so visitors can explore the location on Google Maps.
+</p>
+
+<!-- 1. NATURE -->
+
+<h2>1. Nature & scenic destinations</h2>
+
+<div class="destination">
+
+<h3>1. Papikondalu</h3>
+
+<p>Beautiful green hills, scenic Godavari river views and boat journeys.</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Papikondalu+Andhra+Pradesh" target="_blank">Explore Papikondalu</a>
+
+</div>
+
+<div class="destination">
+
+<h3>2. Maredumilli</h3>
+
+<p>Lush green forests, waterfalls and peaceful nature.</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Maredumilli+Andhra+Pradesh" target="_blank">Explore Maredumilli</a>
+
+</div>
+
+<div class="destination">
+
+<h3>3. Dindi</h3>
+
+<p>Beautiful backwaters, coconut gardens and riverside resorts.</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Dindi+Konaseema" target="_blank">Explore Dindi</a>
+
+</div>
+
+<div class="destination">
+
+<h3>4. Rampa Waterfalls</h3>
+
+<p>A beautiful natural waterfall surrounded by greenery.</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Rampa+Waterfalls+Andhra+Pradesh" target="_blank">Explore Rampa Waterfalls</a>
+
+</div>
+
+
+<!-- 2. TEMPLES -->
+
+<h2>2. Temples & spiritual destinations</h2>
+
+<div class="destination">
+
+<h3>5. Annavaram Temple</h3>
+
+<p>A famous hilltop temple dedicated to Lord Satyanarayana Swamy.</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Annavaram+Temple" target="_blank">Explore Annavaram</a>
+
+</div>
+
+<div class="destination">
+
+<h3>6. Draksharamam Temple</h3>
+
+<p>An ancient and architecturally beautiful Shiva temple.</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Draksharamam+Temple" target="_blank">Explore Draksharamam</a>
+
+</div>
+
+<div class="destination">
+
+<h3>7. Antarvedi Temple</h3>
+
+<p>Famous temple near the meeting point of the Godavari and Bay of Bengal.</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Antarvedi+Temple" target="_blank">Explore Antarvedi</a>
+
+</div>
+
+<div class="destination">
+
+<h3>8. Bhadrachalam Temple</h3>
+
+<p>A well-known pilgrimage destination dedicated to Lord Rama.</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Bhadrachalam+Temple" target="_blank">Explore Bhadrachalam</a>
+
+</div>
+
+
+<!-- 3. BEACHES -->
+
+<h2>3. Beaches & other tourist destinations</h2>
+
+<div class="destination">
+
+<h3>9. Uppada Beach</h3>
+
+<p>A peaceful coastal destination with beautiful sea views.</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Uppada+Beach" target="_blank">Explore Uppada Beach</a>
+
+</div>
+
+<div class="destination">
+
+<h3>10. Coringa Wildlife Sanctuary</h3>
+
+<p>Beautiful mangrove forests and rich wildlife.</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Coringa+Wildlife+Sanctuary" target="_blank">Explore Coringa</a>
+
+</div>
+
+<div class="destination">
+
+<h3>11. Konaseema</h3>
+
+<p>Famous for coconut plantations, green landscapes and peaceful villages.</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Konaseema+Andhra+Pradesh" target="_blank">Explore Konaseema</a>
+
+</div>
+
+
+<!-- 4. RAJAHMUNDRY -->
+
+<h2>4. Rajahmundry local attractions</h2>
+
+<p>These are also useful for short local travel enquiries.</p>
+
+<ul class="local-list">
+
+<li>
+Pushkar Ghat –
+<a href="https://www.google.com/maps/search/?api=1&query=Pushkar+Ghat+Rajahmundry" target="_blank">View location</a>
+</li>
+
+<li>
+Dowlaiswaram Barrage –
+<a href="https://www.google.com/maps/search/?api=1&query=Dowleswaram+Barrage" target="_blank">View location</a>
+</li>
+
+<li>
+ISKCON | Sri Sri Radha Gopinath Dasavatara Temple –
+<a href="https://www.google.com/maps/search/?api=1&query=ISKCON+Rajahmundry" target="_blank">View location</a>
+</li>
+
+<li>
+Cotton Museum, Rajahmundry –
+<a href="https://www.google.com/maps/search/?api=1&query=Sir+Arthur+Cotton+Museum+Rajahmundry" target="_blank">View location</a>
+</li>
+
+</ul>
+
+<p class="tourism-note">
+These destinations are also highlighted in Andhra Pradesh tourism and East Godavari district tourism information.
+</p>
+
+
+<!-- 5. EXPLORE DESTINATIONS -->
+
+<div class="explore-destinations">
+
+<h2>EXPLORE DESTINATIONS WITH US</h2>
+
+<h3>Discover Beautiful Places. Create Wonderful Memories.</h3>
+
+<p>
+Sitara Travels takes you to beautiful destinations, peaceful temples, scenic waterfalls, green forests and stunning beaches.
+</p>
+
+<h4>Our Popular Destinations</h4>
+
+<ul>
+<li>Papikondalu</li>
+<li>Maredumilli</li>
+<li>Dindi</li>
+<li>Rampa Waterfalls</li>
+<li>Annavaram</li>
+<li>Draksharamam</li>
+<li>Antarvedi</li>
+<li>Bhadrachalam</li>
+<li>Uppada Beach</li>
+<li>Coringa Wildlife Sanctuary</li>
+<li>Konaseema</li>
+</ul>
+
+<p>
+From short local trips to memorable outstation journeys, let us make every mile special.
+</p>
+
+<h4 class="gold-caption">Your Destination, Our Drive!</h4>
+
+<p>
+Sitara Travels<br>
+Every Road Has a Story.
+</p>
+
+</div>
+
+</section>
+
+ </p>
+
+ <div class="car-grid">
+
+  <div class="card">
+   <img src="https://uploads.onecompiler.io/45cds2mdk/1797883493401/Ertiga%20Adventure%20Travel%20Poster.png" alt="Ertiga">
+   <h3>ERTIGA DIARIES</h3>
+   <button class="btn"
+   onclick="showGallery('ertiga')">
+   VIEW GALLERY
+   </button>
+  </div>
+
+  <div class="card">
+   <img src="https://uploads.onecompiler.io/45cds2mdk/1797882177368/WhatsApp%20Image%202026-12-19%20at%205.40.57%20PM%20(1).jpeg" alt="Swift">
+   <h3>SWIFT DIARIES</h3>
+   <button class="btn"
+   onclick="showGallery('swift')">
+   VIEW GALLERY
+   </button>
+  </div>
+
+  <div class="card">
+   <img src="https://uploads.onecompiler.io/45cds2mdk/1797882187831/WhatsApp%20Image%202026-12-19%20at%205.40.57%20PM%20(2).jpeg" alt="Brezza">
+   <h3>BREZZA DIARIES</h3>
+   <button class="btn"
+   onclick="showGallery('brezza')">
+   VIEW GALLERY
+   </button>
+  </div>
+
+ </div>
+</section>
+
+<!-- ERTIGA SUBPAGE -->
+
+<section id="ertiga" class="page">
+
+<h2 class="section-title">ERTIGA GALLERY</h2>
+
+ <div class="content">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797880227341/WhatsApp%20Image%202026-12-11%20at%2011.04.13%20AM.jpeg"
+  alt="Maruti Suzuki Ertiga"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797880212718/WhatsApp%20Image%202026-12-11%20at%2011.04.11%20AM.jpeg"
+  alt="Maruti Suzuki Ertiga"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797880194380/WhatsApp%20Image%202026-12-11%20at%2011.04.11%20AM%20(1).jpeg"
+  alt="Maruti Suzuki Ertiga"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797880175770/WhatsApp%20Image%202026-12-11%20at%2011.04.11%20AM%20(2).jpeg"
+  alt="Maruti Suzuki Ertiga"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797880164080/WhatsApp%20Image%202026-12-11%20at%2011.04.12%20AM.jpeg"
+  alt="Maruti Suzuki Ertiga"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797880149503/WhatsApp%20Image%202026-12-11%20at%2011.04.13%20AM%20(2).jpeg"
+  alt="Maruti Suzuki Ertiga"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797880136561/WhatsApp%20Image%202026-12-11%20at%2011.54.35%20AM%20(2).jpeg"
+  alt="Maruti Suzuki Ertiga"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797880125691/WhatsApp%20Image%202026-12-11%20at%2012.12.36%20PM.jpeg"
+  alt="Maruti Suzuki Ertiga"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797880088171/WhatsApp%20Image%202026-12-11%20at%2012.12.35%20PM.jpeg"
+  alt="Maruti Suzuki Ertiga"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797877782760/WhatsApp%20Image%202026-12-11%20at%2011.04.13%20AM%20(1).jpeg"
+  alt="Maruti Suzuki Ertiga"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+
+  <h2 style="margin-top:25px">MARUTI SUZUKI ERTIGA</h2>
+
+  <p>
+  A stylish and spacious 7-seater family car, perfect
+  for comfortable journeys and long-distance travel.
+
+<!-- TEMPLES & EVENTS SECTION -->
+
+<section class="temples-events">
+
+    <h2>Temples & Events</h2>
+
+    <p class="temple-intro">
+    Here are famous temples and cultural events around Rajahmundry
+    (Rajamahendravaram), Andhra Pradesh, for your Sitara Travels
+    website. We've included clickable Google Maps links for customers
+    planning temple visits, festival trips and cultural outings.
+    </p>
+
+
+    <!-- FAMOUS TEMPLES -->
+
+    <h2>🛕 Famous temples in and around Rajahmundry</h2>
+
+
+    <div class="temple-item">
+
+        <h3>1. ISKCON | Sri Sri Radha Gopinath Dasavatara Temple</h3>
+
+        <p>
+        Beautiful Krishna temple beside the Godavari River at Gowthami Ghat.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=ISKCON+Sri+Sri+Radha+Gopinath+Dasavatara+Temple+Rajahmundry"
+        target="_blank">
+        View on Google Maps
+        </a>
+
+    </div>
+
+
+    <div class="temple-item">
+
+        <h3>2. Sri Uma Kotilingeswara Swamy Temple</h3>
+
+        <p>
+        Historic Shiva temple near the Godavari riverfront.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Uma+Kotilingeswara+Swamy+Temple+Rajahmundry"
+        target="_blank">
+        View on Google Maps
+        </a>
+
+    </div>
+
+
+    <div class="temple-item">
+
+        <h3>3. Sri Uma Markandeyeswara Temple</h3>
+
+        <p>
+        An ancient Shiva temple near Pushkar Ghat.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Markandeya+Temple+Rajahmundry"
+        target="_blank">
+        View on Google Maps
+        </a>
+
+    </div>
+
+
+    <div class="temple-item">
+
+        <h3>4. Mahakaleswar Temple</h3>
+
+        <p>
+        A popular Lord Shiva temple in Rajahmundry.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Mahakaleswar+Temple+Rajahmundry"
+        target="_blank">
+        View on Google Maps
+        </a>
+
+    </div>
+
+
+    <div class="temple-item">
+
+        <h3>5. Sri Janardana Swami Mandir, Nava Janardhana Kshetralu</h3>
+
+        <p>
+        A peaceful Vishnu temple in Dowleswaram.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Sri+Janardana+Swamy+Temple+Dowleswaram"
+        target="_blank">
+        View on Google Maps
+        </a>
+
+    </div>
+
+
+    <div class="temple-item">
+
+        <h3>6. Draksharamam Bhimeswara Swamy Temple</h3>
+
+        <p>
+        Famous Pancharama pilgrimage temple and Manikyamba shrine.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Draksharamam+Bhimeswara+Swamy+Temple"
+        target="_blank">
+        View on Google Maps
+        </a>
+
+    </div>
+
+
+    <div class="temple-item">
+
+        <h3>7. Annavaram Satyanarayana Swamy Temple</h3>
+
+        <p>
+        Famous hilltop pilgrimage destination.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Annavaram+Satyanarayana+Swamy+Temple"
+        target="_blank">
+        View on Google Maps
+        </a>
+
+    </div>
+
+
+    <div class="temple-item">
+
+        <h3>8. Bikkavolu Sri Subrahmanya and Ganesh Temples</h3>
+
+        <p>
+        Historic temple destination known for its famous Vinayaka shrine.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Bikkavolu+Sri+Ganesh+Temple"
+        target="_blank">
+        View on Google Maps
+        </a>
+
+    </div>
+
+
+    <div class="temple-item">
+
+        <h3>9. Ryali Jaganmohini Kesava Swamy Temple</h3>
+
+        <p>
+        Famous for its unique Vishnu and Jaganmohini idol.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Ryali+Jaganmohini+Kesava+Swamy+Temple"
+        target="_blank">
+        View on Google Maps
+        </a>
+
+    </div>
+
+
+    <div class="temple-item">
+
+        <h3>10. Korukonda Lakshmi Narasimha Swamy Temple</h3>
+
+        <p>
+        Historic hilltop temple dedicated to Lord Narasimha.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Korukonda+Lakshmi+Narasimha+Swamy+Temple"
+        target="_blank">
+        View on Google Maps
+        </a>
+
+    </div>
+
+
+    <p class="temple-note">
+    These temple destinations are listed in East Godavari district
+    tourism information.
+    </p>
+
+
+    <!-- FESTIVALS AND EVENTS -->
+
+    <h2>🎉 Festivals and cultural events</h2>
+
+    <p class="temple-intro">
+    These are popular annual celebrations and cultural experiences
+    in the Rajahmundry region. Dates can change each year.
+    </p>
+
+
+    <div class="event-item">
+
+        <h3>1. Godavari Pushkaralu</h3>
+
+        <p>
+        Major river festival with religious ceremonies and cultural
+        activities along the Godavari ghats.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Pushkar+Ghat+Rajahmundry"
+        target="_blank">
+        View Pushkar Ghat
+        </a>
+
+    </div>
+
+
+    <div class="event-item">
+
+        <h3>2. Godavari Harathi</h3>
+
+        <p>
+        Beautiful evening river worship and devotional atmosphere.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Godavari+Aarti+Rajahmundry"
+        target="_blank">
+        View Godavari Aarti location
+        </a>
+
+    </div>
+
+
+    <div class="event-item">
+
+        <h3>3. Sri Krishna Janmashtami</h3>
+
+        <p>
+        Devotional celebrations, prayers and cultural programmes at ISKCON.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=ISKCON+Rajahmundry"
+        target="_blank">
+        View ISKCON Temple
+        </a>
+
+    </div>
+
+
+    <div class="event-item">
+
+        <h3>4. Maha Shivaratri</h3>
+
+        <p>
+        Special prayers and temple celebrations at Shiva temples.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Markandeya+Temple+Rajahmundry"
+        target="_blank">
+        View Markandeya Temple
+        </a>
+
+    </div>
+
+
+    <div class="event-item">
+
+        <h3>5. Devi Navaratri</h3>
+
+        <p>
+        Nine days of devotional celebrations and special temple decorations.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Syamalamba+Temple+Rajahmundry"
+        target="_blank">
+        View Syamalamba Temple
+        </a>
+
+    </div>
+
+
+    <div class="event-item">
+
+        <h3>6. Sankranti Celebrations</h3>
+
+        <p>
+        Traditional rangoli, village festivities, cultural programmes
+        and family gatherings.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Rajahmundry+Andhra+Pradesh"
+        target="_blank">
+        Explore Rajahmundry
+        </a>
+
+    </div>
+
+
+    <div class="event-item">
+
+        <h3>7. Local Cultural Programmes</h3>
+
+        <p>
+        Telugu music, dance, literary and traditional performances.
+        </p>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Pushkar+Ghat+Kalavedika+Rajahmundry"
+        target="_blank">
+        View Pushkar Ghat Kalavedika
+        </a>
+
+    </div>
+
+
+    <!-- FINAL CAPTION -->
+
+    <div class="temple-footer-text">
+
+        <h3>Explore Temples & Cultural Events With Us</h3>
+
+        <p>
+        Discover sacred places, experience beautiful traditions
+        and create unforgettable memories with Sitara Travels.
+        </p>
+
+        <h4>Your Destination, Our Drive!</h4>
+
+    </div>
+
+</section>
+
+
+<!-- EVENTS & SPECIAL OCCASION TRAVELS -->
+
+<section class="events-page">
+
+<h2>Events & Special Occasion Travels</h2>
+
+<p class="events-intro">
+For your Sitara Travels website, explore comfortable Ertiga 7-seater travel services for weddings, family functions, celebrations, corporate events and group outings around Rajahmundry and nearby destinations.
+</p>
+
+<h2>1. Wedding & celebration destinations</h2>
+
+<div class="event-item">
+
+<h3>1. Wedding Functions</h3>
+
+<p>
+Comfortable transportation for wedding guests and family members.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Wedding+Venues+Rajahmundry" target="_blank">Explore wedding venues</a>
+
+</div>
+
+<div class="event-item">
+
+<h3>2. Birthday Celebrations</h3>
+
+<p>
+Travel conveniently to birthday parties and special celebrations.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Birthday+Party+Halls+Rajahmundry" target="_blank">Explore party halls</a>
+
+</div>
+
+<div class="event-item">
+
+<h3>3. Engagement Ceremonies</h3>
+
+<p>
+Convenient travel for engagement functions and family gatherings.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Engagement+Function+Halls+Rajahmundry" target="_blank">Explore event venues</a>
+
+</div>
+
+
+<h2>2. Religious & cultural events</h2>
+
+<div class="event-item">
+
+<h3>4. Temple Festivals</h3>
+
+<p>
+Convenient transportation for temple celebrations and religious gatherings.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Famous+Temples+Rajahmundry" target="_blank">Explore temples</a>
+
+</div>
+
+<div class="event-item">
+
+<h3>5. Housewarming Ceremonies</h3>
+
+<p>
+Travel for family members attending new-home celebrations.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Function+Halls+Rajahmundry" target="_blank">Explore function halls</a>
+
+</div>
+
+<div class="event-item">
+
+<h3>6. Family & Cultural Gatherings</h3>
+
+<p>
+Comfortable travel for festivals, reunions and traditional celebrations.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Event+Venues+Rajahmundry" target="_blank">Explore event venues</a>
+
+</div>
+
+
+<h2>3. Corporate & professional events</h2>
+
+<div class="event-item">
+
+<h3>7. Corporate Meetings</h3>
+
+<p>
+Transportation for business meetings and professional gatherings.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Conference+Halls+Rajahmundry" target="_blank">Explore conference halls</a>
+
+</div>
+
+<div class="event-item">
+
+<h3>8. College & School Events</h3>
+
+<p>
+Travel for annual days, celebrations and educational gatherings.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Auditoriums+Rajahmundry" target="_blank">Explore auditoriums</a>
+
+</div>
+
+<div class="event-item">
+
+<h3>9. Exhibitions & Trade Events</h3>
+
+<p>
+Convenient travel to exhibitions, business fairs and public events.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Exhibition+Centres+Andhra+Pradesh" target="_blank">Explore event locations</a>
+
+</div>
+
+
+<h2>4. Special occasion travel</h2>
+
+<ul class="occasion-list">
+
+<li>
+Anniversary Celebrations –
+<a href="https://www.google.com/maps/search/?api=1&query=Restaurants+Rajahmundry" target="_blank">Explore restaurants</a>
+</li>
+
+<li>
+Family Reunions –
+<a href="https://www.google.com/maps/search/?api=1&query=Resorts+Rajahmundry" target="_blank">Explore resorts</a>
+</li>
+
+<li>
+Retirement Functions –
+<a href="https://www.google.com/maps/search/?api=1&query=Function+Halls+Rajahmundry" target="_blank">Explore function halls</a>
+</li>
+
+<li>
+Baby Shower Functions –
+<a href="https://www.google.com/maps/search/?api=1&query=Party+Halls+Rajahmundry" target="_blank">Explore party halls</a>
+</li>
+
+<li>
+Airport Pickups –
+<a href="https://www.google.com/maps/search/?api=1&query=Rajahmundry+Airport" target="_blank">Airport location</a>
+</li>
+
+<li>
+Railway Station Pickups –
+<a href="https://www.google.com/maps/search/?api=1&query=Rajahmundry+Railway+Station" target="_blank">Railway station</a>
+</li>
+
+</ul>
+
+
+<!-- ERITGA PROMOTION -->
+
+<div class="ertiga-promotion">
+
+<h2>🚘 Ertiga 7-Seater – Travel Together!</h2>
+
+<p>
+Our Maruti Suzuki Ertiga 7-seater is a convenient choice for family travel, wedding functions, celebrations and small-group journeys.
+</p>
+
+<p>
+Enjoy comfortable seating, spacious interiors and convenient travel for your special occasions.
+</p>
+
+<h3>Make Every Journey Memorable!</h3>
+
+</div>
+
+
+<!-- READY TO PASTE WEBSITE CONTENT -->
+
+<div class="event-booking-content">
+
+<h2>EVENTS & SPECIAL OCCASION TRAVELS</h2>
+
+<h3>Make Every Celebration Special with Sitara Travels!</h3>
+
+<p>
+Sitara Travels offers convenient travel services for weddings, birthday parties, engagement ceremonies, family functions, temple festivals, corporate meetings and special occasions.
+</p>
+
+<p>
+Our Ertiga 7-seater is a convenient choice for family travel and small-group journeys.
+</p>
+
+<h4>Our Event Travel Services</h4>
+
+<ul>
+<li>Wedding & Reception Travels</li>
+<li>Birthday Party Travels</li>
+<li>Engagement Ceremony Travels</li>
+<li>Temple Festival Travels</li>
+<li>Housewarming Functions</li>
+<li>Family Gatherings</li>
+<li>Corporate Events</li>
+<li>College & School Functions</li>
+<li>Anniversary Celebrations</li>
+<li>Airport & Railway Station Transfers</li>
+</ul>
+
+<p>
+Service Location: Rajahmundry, Andhra Pradesh.
+</p>
+
+<h3>Book Your Special Occasion Ride Today!</h3>
+
+<h4>Your Destination, Our Drive!</h4>
+
+<p>
+SITARA TRAVELS<br>
+Every Road Has a Story.
+</p>
+
+</div>
+
+
+<!-- WHATSAPP BOOKING -->
+
+<div class="event-whatsapp">
+
+<h2>BOOK YOUR EVENT RIDE</h2>
+
+<p>
+Planning a special occasion? Contact us to discuss your travel requirements and vehicle availability.
+</p>
+
+<a href="https://wa.me/916300577859?text=Hello%20Sitara%20Travels%2C%20I%20would%20like%20to%20book%20an%20Ertiga%207-seater%20for%20a%20special%20occasion."
+target="_blank" class="event-book-btn">
+BOOK THROUGH WHATSAPP
+</a>
+
+</div>
+
+</section>
+
+
+  </p>
+
+  <p><strong>
+  Ertiga – Comfort, Space & Togetherness!
+  </strong></p>
+
+  <button class="btn"
+  onclick="showPage('booking')">
+  BOOK ERTIGA
+  </button>
+
+  <button class="btn"
+  onclick="showPage('gallery')">
+  BACK TO GALLERY
+  </button>
+ </div>
+</section>
+
+<!-- SWIFT SUBPAGE -->
+
+<section id="swift" class="page">
+
+ <h2 class="section-title">SWIFT GALLERY</h2>
+
+ <div class="content">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797877834918/WhatsApp%20Image%202026-12-11%20at%2011.54.34%20AM.jpeg"
+  alt="Maruti Suzuki Swift Dzire"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797879235514/WhatsApp%20Image%202026-12-11%20at%207.27.59%20PM.jpeg"
+  alt="Maruti Suzuki Swift Dzire"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797882395329/WhatsApp%20Image%202026-12-11%20at%207.27.58%20PM.jpeg"
+  alt="Maruti Suzuki Swift Dzire"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797882418011/WhatsApp%20Image%202026-12-11%20at%207.27.59%20PM%20(1).jpeg"
+  alt="Maruti Suzuki Swift Dzire"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+   <img src="https://uploads.onecompiler.io/45cds2mdk/1797882431077/WhatsApp%20Image%202026-12-11%20at%207.27.59%20PM%20(2).jpeg"
+  alt="Maruti Suzuki Swift Dzire"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+
+  <h2 style="margin-top:25px">
+  MARUTI SUZUKI SWIFT DZIRE
+  </h2>
+
+  <p>
+  A stylish and comfortable sedan, perfect for city rides,
+  airport transfers and long-distance journeys.
+
+<!-- NATURE & RESORTS SECTION -->
+
+<section class="nature-resorts">
+
+<h2>Nature & Resorts</h2>
+
+<p class="nature-intro">
+Here are some beautiful nature destinations, eco-stays and resorts around Rajahmundry that you can explore with Sitara Travels. We've included clickable Google Maps links so visitors can explore each place.
+</p>
+
+
+<!-- NATURE PLACES -->
+
+<h2>🌿 Nature places to visit</h2>
+
+
+<div class="nature-item">
+
+<h3>1. Maredumilli Forests</h3>
+
+<p>
+Green forests, streams, waterfalls and peaceful nature surroundings. Around 85–90 km from Rajahmundry.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Maredumilli+Forests+Andhra+Pradesh" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="nature-item">
+
+<h3>2. Jalatharangini Waterfalls</h3>
+
+<p>
+A scenic waterfall surrounded by forest and rocks.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Jalatharangini+Waterfalls+Maredumilli" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="nature-item">
+
+<h3>3. Amruthadhara Waterfalls</h3>
+
+<p>
+A forest waterfall and nature outing destination.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Amruthadhara+Waterfalls+Maredumilli" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="nature-item">
+
+<h3>4. Bhupathipalem Reservoir</h3>
+
+<p>
+Reservoir views with green hills and a scenic landscape.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Bhupathipalem+Reservoir+Andhra+Pradesh" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="nature-item">
+
+<h3>5. Gudisa Hill Station</h3>
+
+<p>
+Open hill views and a peaceful countryside atmosphere.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Gudisa+Hill+Station+Andhra+Pradesh" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="nature-item">
+
+<h3>6. Kadiyam Nurseries</h3>
+
+<p>
+Beautiful plant nurseries, flower gardens and greenery. Around 14 km from Rajahmundry.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Kadiyam+Nurseries+Rajahmundry" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="nature-item">
+
+<h3>7. Papikondalu</h3>
+
+<p>
+Scenic Godavari river and hill landscapes; visit through an authorised boat-tour operator.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Papikondalu+Andhra+Pradesh" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="nature-item">
+
+<h3>8. Coringa Wildlife Sanctuary</h3>
+
+<p>
+Mangrove forests, birdlife and nature trails near Kakinada.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Coringa+Wildlife+Sanctuary" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="nature-item">
+
+<h3>9. Rampachodavaram</h3>
+
+<p>
+Forest scenery, waterfalls and beautiful green surroundings.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Rampachodavaram+Andhra+Pradesh" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<p class="nature-note">
+These nature destinations are featured in East Godavari district tourism information and Incredible India.
+</p>
+
+
+<!-- RESORTS SECTION -->
+
+<h2>🏡 Resorts and nature stays</h2>
+
+
+<div class="resort-item">
+
+<h3>1. River Bay Resort</h3>
+
+<p>
+Riverside resort near Gowthami Ghat, Rajahmundry.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=River+Bay+Resort+Rajahmundry" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="resort-item">
+
+<h3>2. Bluemoon Eco Resorts</h3>
+
+<p>
+Nature-oriented resort stay in the Maredumilli region.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Bluemoon+Eco+Resorts+Maredumilli" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="resort-item">
+
+<h3>3. JUNGLE STAR ECO CAMP</h3>
+
+<p>
+Forest and riverside eco-camp near Valamuru.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Jungle+Star+Eco+Camp+Valamuru" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="resort-item">
+
+<h3>4. Aranya Eco Resorts</h3>
+
+<p>
+Green surroundings and a nature-focused stay near Maredumilli.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Aranya+Eco+Resorts+Maredumilli" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="resort-item">
+
+<h3>5. Dindi RVR, A Club Mahindra Associate Resort</h3>
+
+<p>
+Godavari riverside resort in the Dindi area.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Dindi+RVR+Resort+Andhra+Pradesh" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<div class="resort-item">
+
+<h3>6. Vanam Resorts - The Nature's Nest</h3>
+
+<p>
+Nature stay near Maredumilli with greenery and streamside scenery.
+</p>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Vanam+Resorts+The+Natures+Nest+Maredumilli" target="_blank">
+View on Google Maps
+</a>
+
+</div>
+
+
+<!-- FINAL SECTION -->
+
+<div class="nature-footer">
+
+<h2>Explore Nature With Sitara Travels</h2>
+
+<h3>Discover Nature. Experience Peace. Create Memories.</h3>
+
+<p>
+From beautiful forests and waterfalls to peaceful riverside resorts, explore the natural beauty of Andhra Pradesh with Sitara Travels.
+</p>
+
+<h3>Your Destination, Our Drive!</h3>
+
+<p>
+SITARA TRAVELS<br>
+Every Road Has a Story.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- SWIFT DZIRE DESTINATIONS SECTION -->
+<section class="swift-destinations">
+
+  <h1>SWIFT DZIRE DESTINATIONS</h1>
+
+  <p class="swift-tagline">
+    Comfortable rides. Beautiful destinations. Memorable journeys.
+  </p>
+
+  <p>
+    Explore popular destinations from Rajahmundry with our
+    Swift Dzire travel service. Enjoy comfortable journeys
+    for family trips, temple visits, city tours and outstation travel.
+  </p>
+
+  <h2>Popular Travel Destinations</h2>
+
+  <div class="swift-destination-list">
+
+    <div class="swift-place">
+      <h3>1. Visakhapatnam</h3>
+      <p>Beach trips, city tours and family outings.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Visakhapatnam"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>2. Vijayawada</h3>
+      <p>Temple visits, shopping and city travel.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Vijayawada"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>3. Araku Valley</h3>
+      <p>Scenic hill views and nature trips.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Araku+Valley"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>4. Annavaram</h3>
+      <p>Pilgrimage and family temple visits.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Annavaram"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>5. Bhadrachalam</h3>
+      <p>Spiritual trips and family journeys.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Bhadrachalam"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>6. Papikondalu</h3>
+      <p>Nature sightseeing and river-view trips.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Papikondalu"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>7. Maredumilli</h3>
+      <p>Forest scenery and waterfall visits.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Maredumilli"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>8. Konaseema</h3>
+      <p>Green villages, canals and family outings.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Konaseema"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>9. Kakinada</h3>
+      <p>Beach visits, shopping and city tours.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Kakinada"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>10. Amalapuram</h3>
+      <p>Explore the beautiful Konaseema region.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Amalapuram"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>11. Dindi</h3>
+      <p>Backwaters, resorts and peaceful nature stays.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Dindi+Andhra+Pradesh"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>12. Antarvedi</h3>
+      <p>Temple visits, beach and river sightseeing.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Antarvedi"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>13. Draksharamam</h3>
+      <p>Spiritual journeys and temple darshan.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Draksharamam"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>14. Srisailam</h3>
+      <p>Religious tours and family pilgrimages.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Srisailam"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+    <div class="swift-place">
+      <h3>15. Tirupati</h3>
+      <p>Temple darshan and spiritual travel.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Tirupati"
+         target="_blank">Explore on Google Maps</a>
+    </div>
+
+  </div>
+
+  <div class="swift-booking">
+    <h2>Your Journey, Your Destination – We Take You There!</h2>
+
+    <p>
+      Book your comfortable Swift Dzire journey with Sitara Travels.
+    </p>
+
+    <a class="swift-book-btn"
+       href="https://wa.me/916300577859?text=Hello%20Sitara%20Travels%2C%20I%20would%20like%20to%20book%20a%20Swift%20Dzire."
+       target="_blank">
+       Book Swift Dzire on WhatsApp
+    </a>
+  </div>
+
+</section>
+
+
+  </p>
+
+  <p><strong>
+  Swift Dzire – Smart Style, Smooth Journeys!
+  </strong></p>
+
+  <button class="btn"
+  onclick="showPage('booking')">
+  BOOK SWIFT
+  </button>
+
+  <button class="btn"
+  onclick="showPage('gallery')">
+  BACK TO GALLERY
+  </button>
+ </div>
+</section>
+
+<!-- BREZZA SUBPAGE -->
+
+<section id="brezza" class="page">
+
+ <h2 class="section-title">BREZZA GALLERY</h2>
+
+ <div class="content">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797882704948/WhatsApp%20Image%202026-12-11%20at%207.33.58%20PM%20(1).jpeg"
+  alt="Maruti Suzuki Brezza"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797882693093/WhatsApp%20Image%202026-12-11%20at%207.33.58%20PM.jpeg"
+  alt="Maruti Suzuki Brezza"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797882674439/WhatsApp%20Image%202026-12-11%20at%207.33.57%20PM%20(2).jpeg"
+  alt="Maruti Suzuki Brezza"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797882661729/WhatsApp%20Image%202026-12-11%20at%207.33.57%20PM%20(1).jpeg"
+  alt="Maruti Suzuki Brezza"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797882651253/WhatsApp%20Image%202026-12-11%20at%207.33.57%20PM.jpeg"
+  alt="Maruti Suzuki Brezza"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+  <img src="https://uploads.onecompiler.io/45cds2mdk/1797877885924/WhatsApp%20Image%202026-12-11%20at%2011.54.35%20AM%20(1).jpeg"
+  alt="Maruti Suzuki Brezza"
+  style="width:100%;max-width:650px;display:block;margin:auto">
+
+  <h2 style="margin-top:25px">
+  MARUTI SUZUKI BREZZA
+  </h2>
+
+  <p>
+  A stylish and modern SUV, perfect for comfortable
+  city rides and long-distance journeys.
+
+<!-- BEACHES & WATERFALLS SECTION -->
+
+<section class="beaches-waterfalls">
+
+  <h1>BEACHES & WATERFALLS</h1>
+
+  <p class="bw-tagline">
+    Explore Nature. Enjoy the Waves. Experience the Beauty!
+  </p>
+
+  <p>
+    Discover beautiful beaches and refreshing waterfalls near
+    Rajahmundry with Sitara Travels. Enjoy peaceful coastal
+    journeys, forest adventures and memorable family trips.
+  </p>
+
+  <!-- BEACHES SECTION -->
+
+  <h2 class="bw-heading">🏖️ Beaches to Visit</h2>
+
+  <div class="bw-grid">
+
+    <div class="bw-place">
+      <h3>1. Uppada Beach</h3>
+      <p>
+        Beautiful coastline near Kakinada, ideal for a
+        peaceful beach visit.
+      </p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Uppada+Beach"
+         target="_blank" rel="noopener">
+        View Location on Google Maps
+      </a>
+    </div>
+
+    <div class="bw-place">
+      <h3>2. Antarvedi Beach</h3>
+      <p>
+        Quiet beach near the Godavari–Bay of Bengal
+        meeting point.
+      </p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Antarvedi+Beach"
+         target="_blank" rel="noopener">
+        View Location on Google Maps
+      </a>
+    </div>
+
+    <div class="bw-place">
+      <h3>3. Addaripeta Beach</h3>
+      <p>
+        A coastal getaway near Tuni with beautiful
+        open sea views.
+      </p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Addaripeta+Beach"
+         target="_blank" rel="noopener">
+        View Location on Google Maps
+      </a>
+    </div>
+
+  </div>
+
+  <!-- WATERFALLS SECTION -->
+
+  <h2 class="bw-heading">💦 Waterfalls to Visit</h2>
+
+  <div class="bw-grid">
+
+    <div class="bw-place">
+      <h3>1. Rampa Waterfalls</h3>
+      <p>
+        Beautiful forest waterfall near Rampachodavaram,
+        surrounded by greenery.
+      </p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Rampa+Waterfalls"
+         target="_blank" rel="noopener">
+        View Location on Google Maps
+      </a>
+    </div>
+
+    <div class="bw-place">
+      <h3>2. Jalatarangini Waterfall</h3>
+      <p>
+        Multi-level waterfall surrounded by rocks
+        and beautiful greenery.
+      </p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Jalatarangini+Waterfalls"
+         target="_blank" rel="noopener">
+        View Location on Google Maps
+      </a>
+    </div>
+
+    <div class="bw-place">
+      <h3>3. Amruthadhara Waterfall</h3>
+      <p>
+        Scenic seasonal waterfall in a peaceful
+        forest setting.
+      </p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Amruthadhara+Waterfalls"
+         target="_blank" rel="noopener">
+        View Location on Google Maps
+      </a>
+    </div>
+
+    <div class="bw-place">
+      <h3>4. Polluru Waterfalls</h3>
+      <p>
+        Forest waterfall near Mothugudem, known for
+        its beautiful natural surroundings.
+      </p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Polluru+Waterfalls"
+         target="_blank" rel="noopener">
+        View Location on Google Maps
+      </a>
+    </div>
+
+  </div>
+
+  <!-- BOOKING SECTION -->
+
+  <div class="bw-booking">
+
+    <h2>Explore Beaches & Waterfalls With Sitara Travels</h2>
+
+    <p>
+      Make your nature trip special with comfortable
+      travel and memorable experiences.
+    </p>
+
+    <h3>Your Destination, Our Drive!</h3>
+
+    <a class="bw-book-button"
+       href="https://wa.me/916300577859?text=Hello%20Sitara%20Travels%2C%20I%20would%20like%20to%20book%20a%20trip%20to%20a%20beach%20or%20waterfall."
+       target="_blank" rel="noopener">
+       Book Your Trip on WhatsApp
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- BREZZA TRAVEL DESTINATIONS SECTION -->
+
+<section class="brezza-destinations">
+
+  <h1>BREZZA TRAVEL DESTINATIONS</h1>
+
+  <p class="brezza-tagline">
+    Explore More. Travel in Comfort. Discover More.
+  </p>
+
+  <p>
+    Experience comfortable journeys with our Maruti Suzuki Brezza.
+    From beautiful hill stations and peaceful beaches to temple
+    destinations and family holidays, we make every trip memorable.
+  </p>
+
+  <h2>🚙 Popular Travel Destinations</h2>
+
+  <div class="brezza-grid">
+
+    <div class="brezza-place">
+      <h3>1. Lambasingi</h3>
+      <p>Misty hills, cool weather and scenic views.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Lambasingi"
+         target="_blank" rel="noopener">Explore on Google Maps</a>
+    </div>
+
+    <div class="brezza-place">
+      <h3>2. Araku Valley</h3>
+      <p>Beautiful mountain roads and nature sightseeing.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Araku+Valley"
+         target="_blank" rel="noopener">Explore on Google Maps</a>
+    </div>
+
+    <div class="brezza-place">
+      <h3>3. Maredumilli</h3>
+      <p>Forest drives, waterfalls and peaceful nature.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Maredumilli"
+         target="_blank" rel="noopener">Explore on Google Maps</a>
+    </div>
+
+    <div class="brezza-place">
+      <h3>4. Visakhapatnam</h3>
+      <p>Beaches, city tours and family holidays.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Visakhapatnam"
+         target="_blank" rel="noopener">Explore on Google Maps</a>
+    </div>
+
+    <div class="brezza-place">
+      <h3>5. Papikondalu</h3>
+      <p>Scenic nature trips and river-side sightseeing.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Papikondalu"
+         target="_blank" rel="noopener">Explore on Google Maps</a>
+    </div>
+
+    <div class="brezza-place">
+      <h3>6. Konaseema</h3>
+      <p>Green landscapes, village tours and family outings.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Konaseema"
+         target="_blank" rel="noopener">Explore on Google Maps</a>
+    </div>
+
+    <div class="brezza-place">
+      <h3>7. Bhadrachalam</h3>
+      <p>Temple visits and spiritual journeys.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Bhadrachalam"
+         target="_blank" rel="noopener">Explore on Google Maps</a>
+    </div>
+
+    <div class="brezza-place">
+      <h3>8. Dindi</h3>
+      <p>Backwater views and relaxing holidays.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Dindi+Andhra+Pradesh"
+         target="_blank" rel="noopener">Explore on Google Maps</a>
+    </div>
+
+  </div>
+
+  <!-- MORE DESTINATIONS -->
+
+  <h2>📍 More Destinations – Quick Links</h2>
+
+  <div class="brezza-quick-links">
+
+    <p>
+      <strong>9. Vijayawada</strong><br>
+      <a href="https://www.google.com/maps/search/?api=1&query=Vijayawada"
+         target="_blank" rel="noopener">View Location</a>
+    </p>
+
+    <p>
+      <strong>10. Srisailam</strong><br>
+      <a href="https://www.google.com/maps/search/?api=1&query=Srisailam"
+         target="_blank" rel="noopener">View Location</a>
+    </p>
+
+    <p>
+      <strong>11. Tirupati</strong><br>
+      <a href="https://www.google.com/maps/search/?api=1&query=Tirupati"
+         target="_blank" rel="noopener">View Location</a>
+    </p>
+
+    <p>
+      <strong>12. Annavaram</strong><br>
+      <a href="https://www.google.com/maps/search/?api=1&query=Annavaram"
+         target="_blank" rel="noopener">View Location</a>
+    </p>
+
+    <p>
+      <strong>13. Draksharamam</strong><br>
+      <a href="https://www.google.com/maps/search/?api=1&query=Draksharamam"
+         target="_blank" rel="noopener">View Location</a>
+    </p>
+
+    <p>
+      <strong>14. Antarvedi</strong><br>
+      <a href="https://www.google.com/maps/search/?api=1&query=Antarvedi"
+         target="_blank" rel="noopener">View Location</a>
+    </p>
+
+    <p>
+      <strong>15. Kakinada</strong><br>
+      <a href="https://www.google.com/maps/search/?api=1&query=Kakinada"
+         target="_blank" rel="noopener">View Location</a>
+    </p>
+
+    <p>
+      <strong>16. Rajahmundry</strong><br>
+      <a href="https://www.google.com/maps/search/?api=1&query=Rajahmundry"
+         target="_blank" rel="noopener">View Location</a>
+    </p>
+
+  </div>
+
+  <!-- BREZZA BOOKING -->
+
+  <div class="brezza-booking">
+
+    <h2>Explore More With Sitara Travels</h2>
+
+    <p>
+      Enjoy comfortable rides, beautiful destinations
+      and unforgettable travel experiences with our Brezza.
+    </p>
+
+    <h3>Sitara Travels – Every Road Has a Story.</h3>
+
+    <a class="brezza-book-button"
+       href="https://wa.me/916300577859?text=Hello%20Sitara%20Travels%2C%20I%20would%20like%20to%20book%20a%20Maruti%20Suzuki%20Brezza."
+       target="_blank" rel="noopener">
+       Book Brezza on WhatsApp
+    </a>
+
+  </div>
+
+</section>
+
+
+  </p>
+
+  <p><strong>
+  Brezza – Bold Style, Comfortable Journeys!
+  </strong></p>
+
+  <button class="btn"
+  onclick="showPage('booking')">
+  BOOK BREZZA
+  </button>
+
+  <button class="btn"
+  onclick="showPage('gallery')">
+  BACK TO GALLERY
+  </button>
+ </div>
+</section>
+
+<!-- BOOKING PAGE -->
+
+<section id="booking" class="page">
+
+ <h2 class="section-title">BOOK YOUR JOURNEY</h2>
+
+ <p style="text-align:center;margin-bottom:25px">
+ Fill in your trip details. We will receive your enquiry
+ through WhatsApp.
+ </p>
+
+ <form class="booking-form" id="bookingForm">
+
+  <div class="form-grid">
+
+   <div class="form-group">
+    <label>Full Name *</label>
+    <input type="text" id="name" required>
+   </div>
+
+   <div class="form-group">
+    <label>Mobile Number *</label>
+    <input type="tel" id="mobile" required>
+   </div>
+
+   <div class="form-group">
+    <label>Select Vehicle *</label>
+    <select id="vehicle" required>
+     <option value="">Choose vehicle</option>
+     <option>Ertiga</option>
+     <option>Swift Dzire</option>
+     <option>Brezza</option>
+    </select>
+   </div>
+
+   <div class="form-group">
+    <label>Passengers *</label>
+    <select id="passengers" required>
+     <option value="">Select passengers</option>
+     <option>1</option><option>2</option>
+     <option>3</option><option>4</option>
+     <option>5</option><option>6</option>
+     <option>7</option>
+    </select>
+   </div>
+
+   <div class="form-group">
+    <label>Pickup Location *</label>
+    <input type="text" id="pickup" required>
+   </div>
+
+   <div class="form-group">
+    <label>Destination *</label>
+    <input type="text" id="destination" required>
+   </div>
+
+   <div class="form-group">
+    <label>Journey Date *</label>
+    <input type="date" id="date" required>
+   </div>
+
+   <div class="form-group">
+    <label>Pickup Time</label>
+    <input type="time" id="time">
+   </div>
+
+   <div class="form-group full">
+    <label>Additional Requirements</label>
+    <textarea id="notes"></textarea>
+   </div>
+
+   <div class="form-group full">
+    <button class="btn" type="submit">
+    SEND BOOKING ENQUIRY
+    </button>
+   </div>
+
+  </div>
+ </form>
+</section>
+
+<!-- CONTACT PAGE -->
+
+<section id="contact" class="page">
+
+ <h2 class="section-title">CONTACT US</h2>
+
+ <div class="content contact-grid">
+
+  <div class="contact-card">
+   <h3>PHONE</h3>
+   <p>+91 6300577859</p>
+   <a href="tel:+916300577859">Call Us</a>
+  </div>
+
+  <div class="contact-card">
+   <h3>WHATSAPP</h3>
+   <p>Chat for booking enquiries 
+    6300577859</p>
+   <a href="+916300577859"
+   target="_blank">Message Us</a>
+  </div>
+
+  <div class="contact-card">
+   <h3>EMAIL</h3>
+   <p>info.wheelandwonders@gmail.com</p>
+   <a href="mailto:info.wheelandwonders@gmail.com">
+   Send Email
+   </a>
+  </div>
+
+ </div>
+
+ <div style="text-align:center;margin-top:35px">
+  <h3>Luxury in Motion, Memories in Miles.</h3>
+  <p>Thank you for choosing Sitara Travels.</p>
+ </div>
+
+</section>
+
+<footer>
+ <p>Copyright © <span id="year"></span> Sitara Travels</p>
+ <p style="margin-top:8px">
+ Luxury in Motion, Memories in Miles.
+ </p>
+</footer>
+
+<script>
+
+// MAIN PAGE NAVIGATION
+
+function showPage(pageId){
+
+ document.querySelectorAll('.page').forEach(page=>{
+  page.classList.remove('active');
+ });
+
+ const targetPage = document.getElementById(pageId);
+
+if (targetPage) {
+    targetPage.classList.add('active');
+} else {
+    console.error("Page not found. Check pageId:", pageId);
+}
+
+ window.scrollTo({top:0,behavior:'smooth'});
+
+}
+
+// GALLERY SUBPAGE NAVIGATION
+
+function showGallery(vehicle){
+
+ showPage(vehicle);
+
+}
+
+// BOOKING WHATSAPP
+
+const WHATSAPP_NUMBER = "916300577859";
+
+document.getElementById("bookingForm")
+.addEventListener("submit",function(e){
+
+ e.preventDefault();
+
+ if(!this.reportValidity()) return;
+
+ const value = id =>
+ document.getElementById(id).value.trim();
+
+ const message =
+`SITARA TRAVELS BOOKING ENQUIRY
+
+Name: ${value("name")}
+Mobile: ${value("mobile")}
+Vehicle: ${value("vehicle")}
+Passengers: ${value("passengers")}
+Pickup: ${value("pickup")}
+Destination: ${value("destination")}
+Date: ${value("date")}
+Time: ${value("time") || "Not specified"}
+Additional Details: ${value("notes") || "None"}`;
+
+ const url =
+ "https://wa.me/" + WHATSAPP_NUMBER +
+ "?text=" + encodeURIComponent(message);
+
+ window.open(url,"_blank");
+
+});
+
+// DATE AND FOOTER
+
+document.getElementById("date").min =
+new Date().toISOString().split("T")[0];
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
