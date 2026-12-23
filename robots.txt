@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://sitaratravels.github.io/Sitara-Travels/sitemap.xml
